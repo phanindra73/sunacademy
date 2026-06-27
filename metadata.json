@@ -1,0 +1,6 @@
+{
+  "name": "The Sun Technologies Academy Coming Soon",
+  "description": "An elegant, interactive Coming Soon page for The Sun Technologies Academy featuring a live 10-day countdown, waitlist registration, and an overview of upcoming technology programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
